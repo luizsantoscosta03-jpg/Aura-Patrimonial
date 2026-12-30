@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aura Patrimonial</title>
+<meta name="claude:search" content="Site da Aura Patrimonial, gestão de imóveis de temporada em Búzios e Paraty. Apresenta os serviços, valores de referência, um simulador de comissão e contato por WhatsApp. Visual claro em creme, verde sálvia e areia.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--creme:#F9F6F1;--areia:#D4BE9C;--salvia:#6F8577;--mata:#3F5247;--rosa:#D9B9AD;--tinta:#2F2A27}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--creme);color:var(--tinta);font:400 16px/1.7 Montserrat,system-ui,sans-serif}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.15}
+h2{font-size:clamp(2rem,4.5vw,2.9rem);margin-bottom:1.5rem}
+h3{font-size:1.65rem}
+img{max-width:100%;display:block}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--mata);outline-offset:3px}
+.w{width:min(1080px,100% - 40px);margin-inline:auto}
+section{padding-block:clamp(56px,9vw,104px);scroll-margin-top:16px}
+.btn{display:inline-block;background:var(--mata);color:#fff;text-decoration:none;font-weight:500;padding:13px 26px;border-radius:999px}
+.btn:hover{background:var(--tinta)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+header{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:16px}
+.nome{display:flex;align-items:center;gap:10px;text-decoration:none;font:600 1.5rem "Cormorant Garamond",serif;white-space:nowrap}
+.nome img{width:64px}
+nav{display:flex;gap:28px;font-size:.9rem}
+nav a{text-decoration:none}nav a:hover{text-decoration:underline}
+@media(max-width:760px){nav{display:none}}
+.hero{display:grid;grid-template-columns:1.25fr 1fr;gap:48px;align-items:center;padding-block:48px 88px}
+.hero h1{font-size:clamp(2.4rem,5.4vw,4rem)}
+.hero p{max-width:48ch;margin:24px 0 32px}
+.hero img{border-radius:50%;width:min(420px,100%);justify-self:end}
+.links{display:flex;flex-wrap:wrap;gap:24px;align-items:center}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding-top:16px}.hero img{order:-1;justify-self:center;width:250px}}
+</style>
+<header class="w">
+  <a class="nome" href="#inicio"><img src="marca.jpg" alt="">Aura Patrimonial</a>
+  <nav><a href="#servicos">Serviços</a><a href="#valores">Valores</a><a href="#quem">Quem somos</a><a href="#duvidas">Dúvidas</a><a href="#contato">Contato</a></nav>
+</header>
+<main>
+<div class="w hero" id="inicio">
+  <div>
+    <h1>Seu imóvel na praia, cuidado de perto em Búzios e Paraty</h1>
+    <p>Transformamos imóveis de temporada em ativos seguros, rentáveis e sem dor de cabeça, para você aproveitar os resultados com tranquilidade.</p>
+    <div class="links"><a class="btn" href="#contato">Falar sobre meu imóvel</a><a href="#servicos">Ver serviços</a></div>
+  </div>
+  <img src="logo.jpg" alt="Logo da Aura Patrimonial: curadoria, gestão e blindagem">
+</div>
+
+<style>
+.serv{display:grid;grid-template-columns:1fr 1.4fr;gap:12px 48px;padding-block:32px;border-top:1px solid var(--areia)}
+.serv .para{color:var(--salvia);font-size:.9rem;margin-top:8px;font-weight:500}
+.serv p{max-width:62ch}
+@media(max-width:760px){.serv{grid-template-columns:1fr}}
+</style>
+<section class="w" id="servicos">
+  <h2>Como podemos ajudar</h2>
+  <div class="serv"><div><h3>Gestão de alto padrão</h3><p class="para">Para quem mora longe ou não quer operar o dia a dia</p></div><p>Cuidamos da operação completa: precificação inteligente, atendimento acolhedor aos hóspedes, supervisão de limpeza e acompanhamento de ponta a ponta.</p></div>
+  <div class="serv"><div><h3>Curadoria e investidores</h3><p class="para">Para quem quer comprar ou vender na praia</p></div><p>Análise documental (due diligence), verificação das regras do condomínio e avaliação do potencial de rentabilidade da região, em parceria com corretores credenciados.</p></div>
+  <div class="serv"><div><h3>Reservas diretas</h3><p class="para">Para anfitriões e pousadas que dependem de Booking e Airbnb</p></div><p>Estruturamos seu canal próprio de vendas por WhatsApp e Instagram, com contratos sob medida, regras claras de cancelamento e atendimento focado em conversão.</p></div>
+  <div class="serv"><div><h3>Regularização e crises</h3><p class="para">Para imóveis com pendências ou conflitos</p></div><p>Cadastur, conflitos com condomínios, defesas junto ao Airbnb e Booking, notificações extrajudiciais e medidas judiciais quando necessário.</p></div>
+</section>
+
+<style>
+.faixa{background:var(--mata);color:var(--creme)}
+.val{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.val dl div{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-block:16px;border-bottom:1px solid #ffffff33}
+.val dd{font-weight:600}
+.sim{background:var(--creme);color:var(--tinta);padding:32px;border-radius:200px 200px 16px 16px;padding-top:80px;text-align:center}
+.sim label{display:block;margin-bottom:8px}
+.sim input[type=range]{width:100%;accent-color:var(--salvia);margin-block:12px 20px}
+.sim output{display:block;font:600 2.4rem "Cormorant Garamond",serif;line-height:1.2}
+.sim small{display:block;margin-top:16px;line-height:1.5}
+@media(max-width:760px){.val{grid-template-columns:1fr}.sim{padding:72px 20px 24px}}
+</style>
+<div class="faixa"><section class="w val" id="valores">
+  <div>
+    <h2>Valores de referência</h2>
+    <dl>
+      <div><dt>Gestão de alto padrão</dt><dd>20% das reservas fechadas</dd></div>
+      <div><dt>Due diligence</dt><dd>R$ 5.000</dd></div>
+      <div><dt>Reservas diretas</dt><dd>R$ 2.500 a R$ 7.000</dd></div>
+      <div><dt>Regularização e crises</dt><dd>R$ 1.500 a R$ 4.500+</dd></div>
+    </dl>
+    <p style="margin-top:20px;font-size:.9rem">Reservas diretas e regularização são orçadas sob proposta. Na compra ou venda por parceiro, pode haver comissão de intermediação.</p>
+  </div>
+  <div class="sim">
+    <h3>Simule a gestão</h3>
+    <label for="fat">Reservas no mês: <strong id="vfat">R$ 25.000</strong></label>
+    <input id="fat" type="range" min="2000" max="80000" step="1000" value="25000">
+    <span>Comissão da Aura (20%)</span><output id="com" for="fat">R$ 5.000</output>
+    <span>Restante para você</span><output id="resto" for="fat">R$ 20.000</output>
+    <small>Estimativa antes de taxas das plataformas, limpeza e outros custos.</small>
+  </div>
+</section></div>
+
+<style>
+.quem{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.quem p{max-width:56ch}
+.passos{list-style:none;counter-reset:p}
+.passos li{counter-increment:p;position:relative;padding:0 0 28px 64px}
+.passos li::before{content:counter(p);position:absolute;left:0;top:0;width:42px;height:52px;border:1px solid var(--salvia);border-radius:21px 21px 0 0;display:grid;place-items:center;font:600 1.4rem "Cormorant Garamond",serif}
+@media(max-width:760px){.quem{grid-template-columns:1fr}}
+</style>
+<section class="w quem" id="quem">
+  <div>
+    <h2>Quem está por trás</h2>
+    <p>Sou <strong>Taciani Costa</strong>, fundadora da Aura Patrimonial. Advogada, especialista em Direito Imobiliário e com experiência na coordenação de atendimento e demandas judiciais, uni o olhar analítico à paixão pela hospitalidade e pelo mercado de temporada.</p>
+    <p style="margin-top:16px">Meu propósito é uma comunicação simples, próxima e transparente, zelando pelo seu patrimônio como se fosse meu.</p>
+  </div>
+  <div>
+    <h2>Como começamos</h2>
+    <ol class="passos">
+      <li><h3>Conversa inicial</h3>Entendemos o perfil do imóvel, seus objetivos e os principais desafios.</li>
+      <li><h3>Diagnóstico sob medida</h3>Apresentamos um plano claro para proteger e rentabilizar seu patrimônio.</li>
+      <li><h3>Execução e acompanhamento</h3>Colocamos a estratégia em prática, com atendimento próximo e direto.</li>
+    </ol>
+  </div>
+</section>
+
+<style>
+details{border-top:1px solid var(--areia);padding-block:18px}
+details:last-of-type{border-bottom:1px solid var(--areia)}
+summary{cursor:pointer;font-weight:600}
+details p{max-width:70ch;margin-top:10px}
+</style>
+<section class="w" id="duvidas" style="padding-top:0">
+  <h2>Dúvidas frequentes</h2>
+  <details><summary>Vocês atendem só em Búzios e Paraty?</summary><p>A atuação presencial e a rede de parceiros ficam em Búzios e Paraty (RJ). A consultoria documental, a estruturação de reservas diretas e a resolução administrativa de crises atendem todo o Brasil, 100% online.</p></details>
+  <details><summary>Como funciona a remuneração na gestão?</summary><p>É uma parceria: 20% sobre as reservas efetivamente fechadas. Assim, nosso interesse acompanha a rentabilidade do seu imóvel.</p></details>
+  <details><summary>Vocês atuam com medidas judiciais?</summary><p>O foco é prevenção, regularização e proteção contratual. Quando o caso pede uma intervenção mais firme, como notificações, defesas em conflitos com condomínios ou ações cabíveis, conduzimos o acompanhamento jurídico com estratégia e discrição.</p></details>
+</section>
+
+<style>
+.cont{background:#EFE8DC}
+.cg{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+.cg form{display:grid;gap:14px}
+.cg label{display:grid;gap:4px;font-weight:500;font-size:.9rem}
+.cg input,.cg select,.cg textarea{font:inherit;font-size:1rem;padding:11px 12px;border:1px solid var(--areia);border-radius:8px;background:#fff;color:var(--tinta);width:100%}
+.cg .btn{justify-self:start}
+.dados{margin-top:24px;overflow-wrap:anywhere}
+footer{padding-block:28px;font-size:.85rem}
+@media(max-width:760px){.cg{grid-template-columns:1fr}}
+</style>
+<div class="cont"><section class="w cg" id="contato">
+  <div>
+    <h2>Vamos conversar sobre o seu imóvel?</h2>
+    <p class="dados">WhatsApp: (31) 3621-1721<br>E-mail: contato@aurapatrimonial.com.br<br>Instagram: <a href="https://instagram.com/aurapatrimonial" target="_blank" rel="noopener">@aurapatrimonial</a><br>Búzios, Paraty e online</p>
+  </div>
+  <form onsubmit="event.preventDefault()">
+    <label>Seu nome<input id="nm" autocomplete="name"></label>
+    <label>O que você procura<select id="sv"><option>Gestão de alto padrão</option><option>Curadoria para compra ou venda</option><option>Reservas diretas</option><option>Regularização ou crise</option></select></label>
+    <label>Conte sobre o imóvel<textarea id="msg" rows="4"></textarea></label>
+    <a class="btn" id="zap" target="_blank" rel="noopener" href="https://wa.me/553136211721">Enviar pelo WhatsApp</a>
+  </form>
+</section></div>
+</main>
+<footer class="w">Aura Patrimonial. Curadoria, gestão e blindagem.</footer>
+
+<script>
+const $=i=>document.getElementById(i);
+const brl=v=>'R$ '+Math.round(v).toLocaleString('pt-BR');
+function sim(){const v=+$('fat').value;$('vfat').textContent=brl(v);$('com').textContent=brl(v*.2);$('resto').textContent=brl(v*.8)}
+function zap(){const n=$('nm').value.trim(),m=$('msg').value.trim();
+  const t='Olá! '+(n?'Sou '+n+'. ':'')+'Tenho interesse em: '+$('sv').value+'.'+(m?' '+m:'');
+  $('zap').href='https://wa.me/553136211721?text='+encodeURIComponent(t)}
+$('fat').addEventListener('input',sim);
+['nm','sv','msg'].forEach(i=>$(i).addEventListener('input',zap));
+const estado=()=>({fat:$('fat').value,nm:$('nm').value,sv:$('sv').value,msg:$('msg').value});
+function iniciar(d){if(d)for(const k in d)if($(k))$(k).value=d[k];sim();zap()}
+window.claude?.hot?.snapshot(estado);
+window.claude?.hot?.ready?window.claude.hot.ready(iniciar):iniciar(window.claude?.hot?.data);
+</script>
+</body>
+</html>
